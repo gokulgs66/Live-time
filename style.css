@@ -1,0 +1,57 @@
+ /* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full page background */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  color: #000000;
+}
+
+/* Container */
+.contaoiner {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px 60px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+/* Clock text */
+#time {
+  font-size: 4rem;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #000000;
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.7),
+               0 0 30px rgba(255, 0, 150, 0.6);
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+/* Glow animation */
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #fff,
+                 0 0 20px #ff00ff,
+                 0 0 30px #ff00ff;
+  }
+  to {
+    text-shadow: 0 0 20px #fff,
+                 0 0 30px #00ffff,
+                 0 0 40px #00ffff;
+  }
+}
+
+.h11{
+    margin-bottom: 20px;
+    color: rgb(89, 222, 255);
+}
